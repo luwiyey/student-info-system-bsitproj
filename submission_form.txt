@@ -1,0 +1,4 @@
+GitHub repository URL: https://github.com/luwiyey/student-info-system-bsitproj
+Student Name:
+Features implemented:
+Challenges faced:

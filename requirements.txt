@@ -1,0 +1,10 @@
+Flask
+python-dotenv
+PyJWT
+passlib
+flask-cors
+gunicorn
+SQLAlchemy
+pandas
+pytest
+reportlab

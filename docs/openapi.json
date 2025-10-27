@@ -1,0 +1,29 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "SIS API",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/api/login": {
+      "post": {
+        "summary": "Admin login"
+      }
+    },
+    "/api/students": {
+      "get": {
+        "summary": "List students"
+      }
+    },
+    "/api/students/{id}": {
+      "get": {
+        "summary": "Get student by id"
+      }
+    },
+    "/api/analytics": {
+      "get": {
+        "summary": "Analytics"
+      }
+    }
+  }
+}

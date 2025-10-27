@@ -1,0 +1,9 @@
+{
+  "db_url": "sqlite:///api/data/students.db",
+  "json_file": "api/data/students.json",
+  "log_file": "api/logs/app.log",
+  "id_prefix": "S",
+  "admin_user": "admin",
+  "admin_pass": "ChangeThis123",
+  "jwt_secret": "devsecret"
+}
